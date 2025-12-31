@@ -1,0 +1,11 @@
+# Set Java JDK path
+>> $env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-8.0.462.8-hotspot"
+>> 
+>> # Set Spark home directory (relative to your current directory)
+>> $env:SPARK_HOME = "$PWD\system\spark"
+>> 
+>> # Set Hadoop home directory (relative to your current directory)
+>> $env:HADOOP_HOME = "$PWD\system\hadoop"
+>> 
+>> # Add Java, Spark, and Hadoop to system PATH
+>> $env:PATH = "$env:JAVA_HOME\bin;$env:SPARK_HOME\bin;$env:HADOOP_HOME\bin;$env:PATH"
